@@ -1,0 +1,8 @@
+{
+  "name": "Hachidori - Importados",
+  "description": "Una tienda premium de productos importados con asistente inteligente impulsado por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
